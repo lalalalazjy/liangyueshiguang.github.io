@@ -1,0 +1,9 @@
+{
+  "version": 77,
+  "title": "发现新版本",
+  "notes": [
+    "修复待办、生活回忆、留言等表单保存后，按钮有时无法再次点击的问题。",
+    "保存失败后可以在当前表单重试。"
+  ],
+  "apkUrl": "https://lalalalazjy.github.io/liangyueshiguang.github.io/downloads/liangyue-v77.apk"
+}
